@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Евгений Стерхов — исследование клиентов и продуктовая разработка</title>
+<meta name="description" content="Евгений Стерхов, эксперт по исследованию клиентов и продуктовой разработке. Помогаю быстро разработать новый продукт с минимальными расходами или исправить существующий.">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--line:#2a3652;--text:#f1f4fa;--muted:#c3cbdc;--accent:#8fb4ff;--btn:#8fb4ff;--btn-ink:#0b1220}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:500 18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 .3em;font-weight:800}
+h2{font-size:1.55rem;line-height:1.25;margin:0 0 .7em;font-weight:800}
+h3{font-size:1.2rem;margin:0 0 .4em;font-weight:700}
+p{margin:0 0 .8em}
+section{padding:36px 0;border-top:1px solid var(--line)}
+a{color:var(--accent)}
+header{padding:44px 0 36px}
+.hero{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+@media(min-width:700px){.hero{flex-direction:row;align-items:center;gap:32px}}
+.photo{flex:none;width:168px;height:168px;border-radius:50%;border:3px solid var(--accent);background:radial-gradient(circle at 50% 35%,#4a6bb0 0%,#22345f 70%);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.role{font-size:1.25rem;color:var(--muted);font-weight:600;margin-bottom:0}
+.lead{font-size:1.25rem;font-weight:700;margin-top:1em;margin-bottom:0}
+.cases{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:700px){.cases{grid-template-columns:1fr 1fr}}
+.case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.case .big{font-size:1.9rem;font-weight:800;color:var(--accent);line-height:1.15;margin:0 0 .3em}
+.case p{margin:0 0 .6em}.case p:last-child{margin:0}
+.case.wide{grid-column:1/-1}
+.note{color:var(--muted);font-size:1rem;margin-top:18px}
+.srv{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.srv li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-weight:700}
+.contact{display:flex;flex-direction:column;gap:12px}
+@media(min-width:700px){.contact{flex-direction:row;flex-wrap:wrap}.contact .btn{flex:1 1 240px}}
+.btn{display:block;text-align:center;background:var(--btn);color:var(--btn-ink);text-decoration:none;border-radius:12px;padding:16px 20px;font-weight:800;font-size:1.1rem}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.foot{padding:20px 0 48px;color:var(--muted);font-size:1rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="hero">
+<div class="photo"><img src="data:image/webp;base64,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" alt="Евгений Стерхов" width="256" height="256"></div>
+<div>
+<h1>Евгений Стерхов</h1>
+<p class="role">Эксперт по исследованию клиентов и продуктовой разработке</p>
+<p class="lead">Помогаю быстро разработать новый продукт с минимальными расходами или исправить тот, который уже есть.</p>
+</div></div></div></header>
+
+<section><div class="wrap">
+<h2>Результаты команд, с которыми я работал</h2>
+<div class="cases">
+<div class="case"><h3>B2B HR-платформа</h3><p class="big">$250 000 инвестиций</p><p>От ручных продаж до стадии Scale. Команда выросла на 4 человека, выручка за программу около $14 000. Инвестиции привлекли после прохождения трекинга.</p></div>
+<div class="case"><h3>Платформа бытовых услуг</h3><p class="big">300+ заказов</p><p>Первые продажи: около $2 600 выручки. Команда выросла на 3 человека.</p></div>
+<div class="case"><h3>Приложение для рынка цветов</h3><p class="big">Сэкономили около $10 800</p><p>Команда планировала привлечь около $113 000 под дорогую разработку приложения. По итогам трекинга разработку остановили и проверили спрос недорогим Telegram-ботом.</p></div>
+<div class="case"><h3>Проект внутри крупного холдинга</h3><p class="big">Остановили лишние траты</p><p>Холдинг вложил несколько тысяч долларов в «MVP» без технического задания. За программу вернулись к сбору требований, пересобрали команду разработки и перешли на минимальные вложения.</p></div>
+<div class="case wide"><h3>Школьная платформа</h3><p class="big">Смена модели монетизации</p><p>Начинали с 51 платящего ученика без повторных покупок. Перешли к продаже учебных наборов школам: 23 платящих пользователя, из них 11 повторных, предзаказы на 42 комплекта, частная школа оплатила наборы полностью.</p></div>
+</div>
+<p class="note">Названия проектов не указываю по соглашениям о конфиденциальности. Цифры приведены со слов основателей, суммы пересчитаны в доллары США.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Чем могу помочь</h2>
+<ul class="srv">
+<li>Сопровождение продукта до первых продаж</li>
+<li>Анализ бизнес-процессов</li>
+<li>Исследования клиентов и целевой аудитории</li>
+<li>Обучение продуктовых команд</li>
+<li>Проведение акселераторов</li>
+</ul>
+</div></section>
+
+<section><div class="wrap">
+<h2>С кем работаю</h2>
+<p>Со стартапами, с традиционным бизнесом и с организациями инфраструктуры поддержки предпринимательства.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Контакты</h2>
+<div class="contact">
+<a class="btn" href="https://t.me/oon1kum" target="_blank" rel="noopener">Telegram: @oon1kum</a>
+<a class="btn alt" href="https://www.instagram.com/trackermsp" target="_blank" rel="noopener">Instagram: @trackermsp</a>
+<a class="btn alt" href="mailto:e.a.sterkhov@yandex.ru">e.a.sterkhov@yandex.ru</a>
+</div>
+</div></section>
+<div class="foot"><div class="wrap">Евгений Стерхов</div></div>
+</body>
+</html>
